@@ -15,3 +15,5 @@ python3 main.py
 ## License
 
 MIT
+
+Bounty: https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09
